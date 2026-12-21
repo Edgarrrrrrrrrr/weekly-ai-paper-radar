@@ -2,7 +2,7 @@
 
 每周自动更新五个方向的长期重要论文、近期新工作、原文链接和中文精读：Agentic AI、文生图、文生视频、文生图 + Agentic AI、文生视频 + Agentic AI。
 
-- 最新周报：[查看 2026 第 51 周](reports/2026/week-51/README.md)
+- 最新周报：[查看 2026 第 52 周](reports/2026/week-52/README.md)
 - 自动更新：每周一 09:00（北京时间）
 - 来源：arXiv + ICLR + CVPR
 - 结构：长期重要论文 + 本期关注 + 趋势判断
@@ -11,18 +11,18 @@
 
 ## Agentic AI
 
-这个方向的核心已经从“会不会推理”转向“能不能在真实任务中规划、调用工具并稳定完成任务”。 本期可以重点留意：TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery；MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation。
+这个方向的核心已经从“会不会推理”转向“能不能在真实任务中规划、调用工具并稳定完成任务”。 本期可以重点留意：MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation；Learning to Detect Objects from Multi-Agent LiDAR Scans without Manual Labels。
 
 ### 长期重要论文
 
-- [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | [PDF](https://arxiv.org/pdf/2210.03629) | arXiv | [精读](reports/2026/week-51/papers/2210-03629-react-synergizing-reasoning-and-acting-in-language-models.md)
-- [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761) | [PDF](https://arxiv.org/pdf/2302.04761) | arXiv | [精读](reports/2026/week-51/papers/2302-04761-toolformer-language-models-can-teach-themselves-to-use-tools.md)
+- [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | [PDF](https://arxiv.org/pdf/2210.03629) | arXiv | [精读](reports/2026/week-52/papers/2210-03629-react-synergizing-reasoning-and-acting-in-language-models.md)
+- [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761) | [PDF](https://arxiv.org/pdf/2302.04761) | arXiv | [精读](reports/2026/week-52/papers/2302-04761-toolformer-language-models-can-teach-themselves-to-use-tools.md)
 
 ### 本期关注
 
-- [TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery](http://arxiv.org/abs/2612.18647v1) | [PDF](https://arxiv.org/pdf/2612.18647v1) | arXiv | [精读](reports/2026/week-51/papers/2612-18647v1-trek-benchmarking-reaction-level-transition-state-ensemble-recovery.md)
-- [MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-li-mccd-multi-agent-collaboration-based-compositional-diffusio-mccd-multi-agent-collaboration-based-compositional-diffusion-for-complex.md)
-- [Learning to Detect Objects from Multi-Agent LiDAR Scans without Manual Labels](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_Learning_to_Detect_Objects_from__Multi-Agent_LiDAR_Scans_without_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Xia_Learning_to_Detect_Objects_from__Multi-Agent_LiDAR_Scans_without_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-xia-learning-to-detect-objects-from-multi-agent-lidar-scans-wi-learning-to-detect-objects-from-multi-agent-lidar-scans-without-manual-l.md)
+- [MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-li-mccd-multi-agent-collaboration-based-compositional-diffusio-mccd-multi-agent-collaboration-based-compositional-diffusion-for-complex.md)
+- [Learning to Detect Objects from Multi-Agent LiDAR Scans without Manual Labels](https://openaccess.thecvf.com/content/CVPR2025/html/Xia_Learning_to_Detect_Objects_from__Multi-Agent_LiDAR_Scans_without_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Xia_Learning_to_Detect_Objects_from__Multi-Agent_LiDAR_Scans_without_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-xia-learning-to-detect-objects-from-multi-agent-lidar-scans-wi-learning-to-detect-objects-from-multi-agent-lidar-scans-without-manual-l.md)
+- [TANGO: Training-free Embodied AI Agents for Open-world Tasks](https://openaccess.thecvf.com/content/CVPR2025/html/Ziliotto_TANGO_Training-free_Embodied_AI_Agents_for_Open-world_Tasks_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Ziliotto_TANGO_Training-free_Embodied_AI_Agents_for_Open-world_Tasks_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-ziliotto-tango-training-free-embodied-ai-agents-for-open-world-tango-training-free-embodied-ai-agents-for-open-world-tasks.md)
 
 ## 文生图
 
@@ -30,14 +30,14 @@
 
 ### 长期重要论文
 
-- [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752) | [PDF](https://arxiv.org/pdf/2112.10752) | arXiv | [精读](reports/2026/week-51/papers/2112-10752-high-resolution-image-synthesis-with-latent-diffusion-models.md)
-- [Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.05543) | [PDF](https://arxiv.org/pdf/2302.05543) | arXiv | [精读](reports/2026/week-51/papers/2302-05543-adding-conditional-control-to-text-to-image-diffusion-models.md)
+- [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752) | [PDF](https://arxiv.org/pdf/2112.10752) | arXiv | [精读](reports/2026/week-52/papers/2112-10752-high-resolution-image-synthesis-with-latent-diffusion-models.md)
+- [Adding Conditional Control to Text-to-Image Diffusion Models](https://arxiv.org/abs/2302.05543) | [PDF](https://arxiv.org/pdf/2302.05543) | arXiv | [精读](reports/2026/week-52/papers/2302-05543-adding-conditional-control-to-text-to-image-diffusion-models.md)
 
 ### 本期关注
 
-- [MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-li-mccd-multi-agent-collaboration-based-compositional-diffusio-mccd-multi-agent-collaboration-based-compositional-diffusion-for-complex.md)
-- [Self-Cross Diffusion Guidance for Text-to-Image Synthesis of Similar Subjects](https://openaccess.thecvf.com/content/CVPR2025/html/Qiu_Self-Cross_Diffusion_Guidance_for_Text-to-Image_Synthesis_of_Similar_Subjects_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Qiu_Self-Cross_Diffusion_Guidance_for_Text-to-Image_Synthesis_of_Similar_Subjects_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-qiu-self-cross-diffusion-guidance-for-text-to-image-synthesis-self-cross-diffusion-guidance-for-text-to-image-synthesis-of-similar-sub.md)
-- [Make It Count: Text-to-Image Generation with an Accurate Number of Objects](https://openaccess.thecvf.com/content/CVPR2025/html/Binyamin_Make_It_Count_Text-to-Image_Generation_with_an_Accurate_Number_of_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Binyamin_Make_It_Count_Text-to-Image_Generation_with_an_Accurate_Number_of_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-binyamin-make-it-count-text-to-image-generation-with-an-accura-make-it-count-text-to-image-generation-with-an-accurate-number-of-object.md)
+- [MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-li-mccd-multi-agent-collaboration-based-compositional-diffusio-mccd-multi-agent-collaboration-based-compositional-diffusion-for-complex.md)
+- [Self-Cross Diffusion Guidance for Text-to-Image Synthesis of Similar Subjects](https://openaccess.thecvf.com/content/CVPR2025/html/Qiu_Self-Cross_Diffusion_Guidance_for_Text-to-Image_Synthesis_of_Similar_Subjects_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Qiu_Self-Cross_Diffusion_Guidance_for_Text-to-Image_Synthesis_of_Similar_Subjects_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-qiu-self-cross-diffusion-guidance-for-text-to-image-synthesis-self-cross-diffusion-guidance-for-text-to-image-synthesis-of-similar-sub.md)
+- [Make It Count: Text-to-Image Generation with an Accurate Number of Objects](https://openaccess.thecvf.com/content/CVPR2025/html/Binyamin_Make_It_Count_Text-to-Image_Generation_with_an_Accurate_Number_of_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Binyamin_Make_It_Count_Text-to-Image_Generation_with_an_Accurate_Number_of_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-binyamin-make-it-count-text-to-image-generation-with-an-accura-make-it-count-text-to-image-generation-with-an-accurate-number-of-object.md)
 
 ## 文生视频
 
@@ -45,46 +45,47 @@
 
 ### 长期重要论文
 
-- [Video Diffusion Models](https://arxiv.org/abs/2204.03458) | [PDF](https://arxiv.org/pdf/2204.03458) | arXiv | [精读](reports/2026/week-51/papers/2204-03458-video-diffusion-models.md)
-- [Imagen Video: High Definition Video Generation with Diffusion Models](https://arxiv.org/abs/2210.02303) | [PDF](https://arxiv.org/pdf/2210.02303) | arXiv | [精读](reports/2026/week-51/papers/2210-02303-imagen-video-high-definition-video-generation-with-diffusion-models.md)
+- [Video Diffusion Models](https://arxiv.org/abs/2204.03458) | [PDF](https://arxiv.org/pdf/2204.03458) | arXiv | [精读](reports/2026/week-52/papers/2204-03458-video-diffusion-models.md)
+- [Imagen Video: High Definition Video Generation with Diffusion Models](https://arxiv.org/abs/2210.02303) | [PDF](https://arxiv.org/pdf/2210.02303) | arXiv | [精读](reports/2026/week-52/papers/2210-02303-imagen-video-high-definition-video-generation-with-diffusion-models.md)
 
 ### 本期关注
 
-- [FloVD: Optical Flow Meets Video Diffusion Model for Enhanced Camera-Controlled Video Synthesis](https://openaccess.thecvf.com/content/CVPR2025/html/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-jin-flovd-optical-flow-meets-video-diffusion-model-for-enhance-flovd-optical-flow-meets-video-diffusion-model-for-enhanced-camera-contr.md)
-- [The Devil is in the Prompts: Retrieval-Augmented Prompt Optimization for Text-to-Video Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Gao_The_Devil_is_in_the_Prompts_Retrieval-Augmented_Prompt_Optimization_for_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Gao_The_Devil_is_in_the_Prompts_Retrieval-Augmented_Prompt_Optimization_for_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-gao-the-devil-is-in-the-prompts-retrieval-augmented-prompt-opt-the-devil-is-in-the-prompts-retrieval-augmented-prompt-optimization-for.md)
-- [BlobGEN-Vid: Compositional Text-to-Video Generation with Blob Video Representations](https://openaccess.thecvf.com/content/CVPR2025/html/Feng_BlobGEN-Vid_Compositional_Text-to-Video_Generation_with_Blob_Video_Representations_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Feng_BlobGEN-Vid_Compositional_Text-to-Video_Generation_with_Blob_Video_Representations_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-feng-blobgen-vid-compositional-text-to-video-generation-with-b-blobgen-vid-compositional-text-to-video-generation-with-blob-video-repre.md)
+- [FloVD: Optical Flow Meets Video Diffusion Model for Enhanced Camera-Controlled Video Synthesis](https://openaccess.thecvf.com/content/CVPR2025/html/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-jin-flovd-optical-flow-meets-video-diffusion-model-for-enhance-flovd-optical-flow-meets-video-diffusion-model-for-enhanced-camera-contr.md)
+- [The Devil is in the Prompts: Retrieval-Augmented Prompt Optimization for Text-to-Video Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Gao_The_Devil_is_in_the_Prompts_Retrieval-Augmented_Prompt_Optimization_for_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Gao_The_Devil_is_in_the_Prompts_Retrieval-Augmented_Prompt_Optimization_for_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-gao-the-devil-is-in-the-prompts-retrieval-augmented-prompt-opt-the-devil-is-in-the-prompts-retrieval-augmented-prompt-optimization-for.md)
+- [BlobGEN-Vid: Compositional Text-to-Video Generation with Blob Video Representations](https://openaccess.thecvf.com/content/CVPR2025/html/Feng_BlobGEN-Vid_Compositional_Text-to-Video_Generation_with_Blob_Video_Representations_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Feng_BlobGEN-Vid_Compositional_Text-to-Video_Generation_with_Blob_Video_Representations_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-feng-blobgen-vid-compositional-text-to-video-generation-with-b-blobgen-vid-compositional-text-to-video-generation-with-blob-video-repre.md)
 
 ## 文生图 + Agentic AI
 
-这个方向更值得关注的是：大模型如何成为图像生成与编辑工具链的编排层，让生成流程可拆解、可修正、可多步执行。 本期可以重点留意：MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation；Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model。
+这个方向更值得关注的是：大模型如何成为图像生成与编辑工具链的编排层，让生成流程可拆解、可修正、可多步执行。 本期可以重点留意：MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation；DARTCache: Dual-Stage Temporal Reuse Planning for Efficient Inversion-Based Editing。
 
 ### 长期重要论文
 
-- [Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models](https://arxiv.org/abs/2303.04671) | [PDF](https://arxiv.org/pdf/2303.04671) | arXiv | [精读](reports/2026/week-51/papers/2303-04671-visual-chatgpt-talking-drawing-and-editing-with-visual-foundation-models.md)
-- [MM-REACT: Prompting ChatGPT for Multimodal Reasoning and Action](https://arxiv.org/abs/2303.11381) | [PDF](https://arxiv.org/pdf/2303.11381) | arXiv | [精读](reports/2026/week-51/papers/2303-11381-mm-react-prompting-chatgpt-for-multimodal-reasoning-and-action.md)
+- [Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models](https://arxiv.org/abs/2303.04671) | [PDF](https://arxiv.org/pdf/2303.04671) | arXiv | [精读](reports/2026/week-52/papers/2303-04671-visual-chatgpt-talking-drawing-and-editing-with-visual-foundation-models.md)
+- [MM-REACT: Prompting ChatGPT for Multimodal Reasoning and Action](https://arxiv.org/abs/2303.11381) | [PDF](https://arxiv.org/pdf/2303.11381) | arXiv | [精读](reports/2026/week-52/papers/2303-11381-mm-react-prompting-chatgpt-for-multimodal-reasoning-and-action.md)
 
 ### 本期关注
 
-- [MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-li-mccd-multi-agent-collaboration-based-compositional-diffusio-mccd-multi-agent-collaboration-based-compositional-diffusion-for-complex.md)
-- [Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](http://arxiv.org/abs/2612.18943v1) | [PDF](https://arxiv.org/pdf/2612.18943v1) | arXiv | [精读](reports/2026/week-51/papers/2612-18943v1-qwen-image-2-1-a-general-fast-and-strong-open-image-generation-foundatio.md)
+- [MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation](https://openaccess.thecvf.com/content/CVPR2025/html/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MCCD_Multi-Agent_Collaboration-based_Compositional_Diffusion_for_Complex_Text-to-Image_Generation_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-52/papers/cvpr-2025-li-mccd-multi-agent-collaboration-based-compositional-diffusio-mccd-multi-agent-collaboration-based-compositional-diffusion-for-complex.md)
+- [DARTCache: Dual-Stage Temporal Reuse Planning for Efficient Inversion-Based Editing](http://arxiv.org/abs/2612.31063v1) | [PDF](https://arxiv.org/pdf/2612.31063v1) | arXiv | [精读](reports/2026/week-52/papers/2612-31063v1-dartcache-dual-stage-temporal-reuse-planning-for-efficient-inversion-bas.md)
 
 ## 文生视频 + Agentic AI
 
-这个方向正在从单纯的视频生成走向可交互环境、世界模型和长时序控制，为 Agent 提供训练与模拟空间。 本期可以重点留意：FloVD: Optical Flow Meets Video Diffusion Model for Enhanced Camera-Controlled Video Synthesis；Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot。
+这个方向正在从单纯的视频生成走向可交互环境、世界模型和长时序控制，为 Agent 提供训练与模拟空间。 本期可以重点留意：ReFactor: Reflection-Augmented Agentic Video Generation；SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions。
 
 ### 长期重要论文
 
-- [World Models](https://arxiv.org/abs/1803.10122) | [PDF](https://arxiv.org/pdf/1803.10122) | arXiv | [精读](reports/2026/week-51/papers/1803-10122-world-models.md)
-- [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) | [PDF](https://arxiv.org/pdf/2402.15391) | arXiv | [精读](reports/2026/week-51/papers/2402-15391-genie-generative-interactive-environments.md)
+- [World Models](https://arxiv.org/abs/1803.10122) | [PDF](https://arxiv.org/pdf/1803.10122) | arXiv | [精读](reports/2026/week-52/papers/1803-10122-world-models.md)
+- [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) | [PDF](https://arxiv.org/pdf/2402.15391) | arXiv | [精读](reports/2026/week-52/papers/2402-15391-genie-generative-interactive-environments.md)
 
 ### 本期关注
 
-- [FloVD: Optical Flow Meets Video Diffusion Model for Enhanced Camera-Controlled Video Synthesis](https://openaccess.thecvf.com/content/CVPR2025/html/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.html) | [PDF](https://openaccess.thecvf.com/content/CVPR2025/papers/Jin_FloVD_Optical_Flow_Meets_Video_Diffusion_Model_for_Enhanced_Camera-Controlled_CVPR_2025_paper.pdf) | CVPR 2025 | [精读](reports/2026/week-51/papers/cvpr-2025-jin-flovd-optical-flow-meets-video-diffusion-model-for-enhance-flovd-optical-flow-meets-video-diffusion-model-for-enhanced-camera-contr.md)
-- [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](http://arxiv.org/abs/2612.18668v1) | [PDF](https://arxiv.org/pdf/2612.18668v1) | arXiv | [精读](reports/2026/week-51/papers/2612-18668v1-thinker-rsi-a-self-improving-agentic-harness-for-humanoid-robot.md)
-- [EmbodiChain: Generative Simulation and Model Learning for Physical AI](http://arxiv.org/abs/2612.18550v1) | [PDF](https://arxiv.org/pdf/2612.18550v1) | arXiv | [精读](reports/2026/week-51/papers/2612-18550v1-embodichain-generative-simulation-and-model-learning-for-physical-ai.md)
+- [ReFactor: Reflection-Augmented Agentic Video Generation](http://arxiv.org/abs/2612.30972v1) | [PDF](https://arxiv.org/pdf/2612.30972v1) | arXiv | [精读](reports/2026/week-52/papers/2612-30972v1-refactor-reflection-augmented-agentic-video-generation.md)
+- [SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions](http://arxiv.org/abs/2612.31328v1) | [PDF](https://arxiv.org/pdf/2612.31328v1) | arXiv | [精读](reports/2026/week-52/papers/2612-31328v1-solo-self-supervised-on-policy-rl-from-offline-agent-interactions.md)
+- [Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments](http://arxiv.org/abs/2612.30753v1) | [PDF](https://arxiv.org/pdf/2612.30753v1) | arXiv | [精读](reports/2026/week-52/papers/2612-30753v1-benchmarking-and-developing-optimized-agentic-ai-workflows-for-enterpris.md)
 
 ## 历史周报
 
+- [2026 第 52 周](reports/2026/week-52/README.md)
 - [2026 第 51 周](reports/2026/week-51/README.md)
 - [2026 第 50 周](reports/2026/week-50/README.md)
 - [2026 第 49 周](reports/2026/week-49/README.md)
@@ -92,7 +93,6 @@
 - [2026 第 47 周](reports/2026/week-47/README.md)
 - [2026 第 46 周](reports/2026/week-46/README.md)
 - [2026 第 45 周](reports/2026/week-45/README.md)
-- [2026 第 44 周](reports/2026/week-44/README.md)
 
 ## 说明
 
