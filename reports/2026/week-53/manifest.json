@@ -1,0 +1,960 @@
+{
+  "week": "2026/week-53",
+  "headline": "2026 年当前阶段，更值得跟踪的是 Agent 与视觉生成交叉方向的系统化演进。",
+  "overview": "这份周报不再只看最近几天的新论文，而是把每个方向的长期基石、近期值得关注的新工作、以及研究趋势放在一起看，帮助你做路线判断。",
+  "topics": [
+    {
+      "topic_name": "Agentic AI",
+      "topic_name_zh": "Agentic AI",
+      "summary": "这个方向的核心已经从“会不会推理”转向“能不能在真实任务中规划、调用工具并稳定完成任务”。 本期可以重点留意：Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers；Manicraft: Agentic Manipulation of Articulated Objects。",
+      "trend_signals": [
+        "更强调工具使用与规划，而不只是语言推理。 本期样本数：3。",
+        "研究目标逐步转向真实环境任务完成度。",
+        "鲁棒性、恢复能力和可验证性会越来越重要。"
+      ],
+      "landmark_papers": [
+        {
+          "rank": 1,
+          "importance_score": 98,
+          "selection_reason": "这是 Agentic AI 的长期基石论文之一，适合用来理解“思考 + 行动”范式的原点。",
+          "direction_fit": "Agentic AI",
+          "detail_path": "papers/2210-03629-react-synergizing-reasoning-and-acting-in-language-models.md",
+          "paper": {
+            "paper_id": "2210.03629",
+            "source": "arXiv",
+            "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+            "abstract": "这篇工作提出让语言模型在推理轨迹和外部动作之间交替执行，形成后续 Agent 领域最经典的闭环范式之一。",
+            "authors": [
+              "Shunyu Yao",
+              "Jeffrey Zhao",
+              "Dian Yu"
+            ],
+            "categories": [],
+            "published": "2022-01-01 00:00:00+00:00",
+            "updated": "2022-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2210.03629",
+            "pdf_url": "https://arxiv.org/pdf/2210.03629",
+            "venue": "",
+            "published_label": "2022",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Agentic AI"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Agentic AI": 100.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 97,
+          "selection_reason": "如果你关心 Agent 的工具使用能力，这篇是必须长期放在视野里的代表工作。",
+          "direction_fit": "Agentic AI",
+          "detail_path": "papers/2302-04761-toolformer-language-models-can-teach-themselves-to-use-tools.md",
+          "paper": {
+            "paper_id": "2302.04761",
+            "source": "arXiv",
+            "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+            "abstract": "这篇论文展示了语言模型可以通过自监督方式学习何时调用计算器、搜索、翻译等外部工具，是工具调用路线的代表作。",
+            "authors": [
+              "Timo Schick",
+              "Jane Dwivedi-Yu",
+              "Roberto Dessi"
+            ],
+            "categories": [],
+            "published": "2023-01-01 00:00:00+00:00",
+            "updated": "2023-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2302.04761",
+            "pdf_url": "https://arxiv.org/pdf/2302.04761",
+            "venue": "",
+            "published_label": "2023",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Agentic AI"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Agentic AI": 100.0
+            }
+          }
+        }
+      ],
+      "recent_papers": [
+        {
+          "rank": 1,
+          "importance_score": 85,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 Agentic AI 的关键特征。",
+          "direction_fit": "Agentic AI",
+          "detail_path": "papers/2612-41316v1-scalable-deterministic-and-agentic-investigation-of-faers-pharmacovigila.md",
+          "paper": {
+            "paper_id": "2612.41316v1",
+            "source": "arXiv",
+            "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+            "abstract": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation",
+            "authors": [
+              "Hossein Sholehrasa",
+              "Xuan Xu",
+              "Shahzad Raza",
+              "Doina Caragea",
+              "Muhammad Talha Shaukat",
+              "Faiz Anwer",
+              "Majid Jaberi-Douraki"
+            ],
+            "categories": [
+              "q-bio.QM",
+              "cs.AI"
+            ],
+            "published": "2026-12-24 17:42:26+00:00",
+            "updated": "2026-12-24 17:42:26+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41316v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41316v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Agentic AI"
+            ],
+            "keyword_score": 10.0,
+            "topic_scores": {
+              "Agentic AI": 10.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 83,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 Agentic AI 的关键特征。",
+          "direction_fit": "Agentic AI",
+          "detail_path": "papers/2612-41040v1-manicraft-agentic-manipulation-of-articulated-objects.md",
+          "paper": {
+            "paper_id": "2612.41040v1",
+            "source": "arXiv",
+            "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+            "abstract": "Learning to manipulate articulated objects requires diverse data that couple hand motion, contact, and part articulation. Capturing such data requires physical objects, human demonstrations, and 3D annotation or reconstruction, and the captured motion must be retargeted and tracked before it can be executed in physics simulation. Agentic coding is emerging as an approach to synthetic data generation, with recent methods constructing articulated 3D assets as executable programs that an agent iteratively runs and revises. We present Manicraft, an agentic framework that extends this approach from asset construction to hand-object interaction, synthesizing manipulation episodes from simulation-ready articulated assets and task instructions. A large language model (LLM) agent selects contact candidates derived from asset geometry, adapts reusable hand templates, assigns hand roles, and writes executable motion programs. It tests these programs in physics simulation and revises them using feedback on contact, articulation progress, and object base motion, without per-object demonstrations or manually annotated affordance keypoints. Using Manicraft, we construct Manicraft-20K, a dataset of 23,316 simulation-ready manipulation episodes over 7,914 object instances from 240 categories. Experiments show that Manicraft outperforms baseline methods on articulated manipulation tasks, and that pretraining on Manicraft-20K data improves performance on hand-object motion generation tasks.",
+            "authors": [
+              "Fernando Julio Cendra",
+              "Shangzhe Wu",
+              "Gül Varol"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 14:20:46+00:00",
+            "updated": "2026-12-24 14:20:46+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41040v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41040v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Agentic AI",
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 25.0,
+            "topic_scores": {
+              "Agentic AI": 9.0,
+              "Text-to-Video + Agentic AI": 25.0
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "importance_score": 83,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 Agentic AI 的关键特征。",
+          "direction_fit": "Agentic AI",
+          "detail_path": "papers/2612-41017v1-gcl-mad-graph-guided-conflict-localization-for-llm-multi-agent-debate.md",
+          "paper": {
+            "paper_id": "2612.41017v1",
+            "source": "arXiv",
+            "title": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+            "abstract": "Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. However, final decisions in existing MAD may be influenced by arguments presented with greater fluency or confidence rather than the actual correctness of reasoning. Moreover, intermediate reasoning errors are often embedded within plausible complete reasoning trajectories, making it difficult to identify which specific steps are responsible for an incorrect conclusion. To address these limitations, we propose \\method{}, a structured multi-agent debate framework that shifts debate from exchanging complete reasoning trajectories to reasoning about verifiable epistemic components. Specifically, outputs from agents with complementary roles are organized into structured fields, such as an answer, assumptions, or skeptical points or boundary conditions, with each populated field represented as one epistemic component node. Based on these components, a graph-construction agent organizes potential relationships among these components into an Epistemic Conflict Graph, where conflict edges are associated with explicit rationales describing their underlying causes. Guided by this graph, \\method{} identifies conflict-related edges and their associated components, enabling targeted verification only within these regions rather than re-verifying complete reasoning trajectories. Experiments across six reasoning benchmarks and two backbone models show that \\method{} consistently improves reasoning performance and supports more reliable answer correction through localized verification.",
+            "authors": [
+              "Qiqi Wan",
+              "Jingyun Zhang",
+              "Hao Peng",
+              "Li Sun",
+              "Zhenhao Huang",
+              "Na Han",
+              "Cunli Mao",
+              "Min He",
+              "Hui Lin"
+            ],
+            "categories": [
+              "cs.AI"
+            ],
+            "published": "2026-12-24 14:06:39+00:00",
+            "updated": "2026-12-24 14:06:39+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41017v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41017v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Agentic AI"
+            ],
+            "keyword_score": 9.0,
+            "topic_scores": {
+              "Agentic AI": 9.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_name": "Text-to-Image",
+      "topic_name_zh": "文生图",
+      "summary": "纯文生图方向更值得关注模型可控性、编辑能力、效率和数据配方，而最新方法往往会先在顶会和 arXiv 同步冒出来。 本期可以重点留意：DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation；Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees。",
+      "trend_signals": [
+        "图像生成研究继续关注更强可控性和更低推理成本。 本期样本数：3。",
+        "高质量编辑、局部约束和一致性是更实用的方向。",
+        "CVPR / ICLR 里的方法论文通常比单篇 demo 更值得长期看。"
+      ],
+      "landmark_papers": [
+        {
+          "rank": 1,
+          "importance_score": 98,
+          "selection_reason": "这篇几乎是现代文生图路线的基石论文，长期都值得反复回看。",
+          "direction_fit": "文生图",
+          "detail_path": "papers/2112-10752-high-resolution-image-synthesis-with-latent-diffusion-models.md",
+          "paper": {
+            "paper_id": "2112.10752",
+            "source": "arXiv",
+            "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "abstract": "Latent Diffusion Models 是今天大多数文生图系统的关键技术基础之一，把扩散过程搬到潜空间，大幅降低了成本。",
+            "authors": [
+              "Robin Rombach",
+              "Andreas Blattmann",
+              "Dominik Lorenz"
+            ],
+            "categories": [],
+            "published": "2021-01-01 00:00:00+00:00",
+            "updated": "2021-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2112.10752",
+            "pdf_url": "https://arxiv.org/pdf/2112.10752",
+            "venue": "",
+            "published_label": "2021",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Image"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Image": 100.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 97,
+          "selection_reason": "如果你关心文生图真正可用性，这篇比很多“更大模型”论文更值得长期看。",
+          "direction_fit": "文生图",
+          "detail_path": "papers/2302-05543-adding-conditional-control-to-text-to-image-diffusion-models.md",
+          "paper": {
+            "paper_id": "2302.05543",
+            "source": "arXiv",
+            "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+            "abstract": "ControlNet 展示了如何在保持大模型能力的同时加入强条件控制，这条路线对可控生成和实际工作流影响极大。",
+            "authors": [
+              "Lvmin Zhang",
+              "Anyi Rao",
+              "Maneesh Agrawala"
+            ],
+            "categories": [],
+            "published": "2023-01-01 00:00:00+00:00",
+            "updated": "2023-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2302.05543",
+            "pdf_url": "https://arxiv.org/pdf/2302.05543",
+            "venue": "",
+            "published_label": "2023",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Image"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Image": 100.0
+            }
+          }
+        }
+      ],
+      "recent_papers": [
+        {
+          "rank": 1,
+          "importance_score": 87,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生图 的关键特征。",
+          "direction_fit": "文生图",
+          "detail_path": "papers/2612-40975v1-draft-detail-representations-as-flow-generated-continuous-text-latents-f.md",
+          "paper": {
+            "paper_id": "2612.40975v1",
+            "source": "arXiv",
+            "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
+            "abstract": "Prompt expansion for text-to-image generation typically decodes text first and re-encodes it for the image generator. We present DRAFT (Detail Representations As Flow-generated continuous Text-latents), which generates a detailed description $D$ directly in the continuous space of a frozen text encoder and feeds it alongside the prompt $P$ into a pixel-space image flow within one shared model, reading $D$ out as text only when needed. A single backbone with 956M trainable parameters performs continuous description generation, parallel text read-out, and pixel-space image synthesis without an external generative language model or a VAE. We train DRAFT for 400k steps on over 23M curated prompt-detail-image triples; to improve image synthesis with few-step sampled descriptions, we branch DRAFT-R for the final 50k steps by conditioning part of its image training on descriptions sampled online by the model. With 100 text steps, DRAFT scores 81.87 on DPG-Bench and 64.46 on GenEval; with eight text steps, DRAFT-R reaches 84.57 and 69.02 and cuts end-to-end latency by 32% on a single A800. At the default sampling budgets, the continuous description and its re-encoded text read-out produce closely matched prompt-following scores, allowing users to inspect and edit the description in text to steer visual details before synthesis. For DRAFT-R, more text steps can improve word retention without improving GenEval. The code and annotations for all eight source datasets are publicly available via https://github.com/wolfvoid/DRAFT.",
+            "authors": [
+              "Bingyin Mei",
+              "Alexander Ye",
+              "Aziel Huang",
+              "Kaiqi Liu",
+              "Haoqin Hong",
+              "Yuzhuo Chen",
+              "Weibang Wang",
+              "Yifan Dai",
+              "Jun Huang",
+              "Jie Huang",
+              "Chen Gong",
+              "Peiling Liu",
+              "Jiahao Yuan",
+              "Jialin Li"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 13:37:42+00:00",
+            "updated": "2026-12-24 13:37:42+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.40975v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.40975v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Image"
+            ],
+            "keyword_score": 11.0,
+            "topic_scores": {
+              "Text-to-Image": 11.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 81,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生图 的关键特征。",
+          "direction_fit": "文生图",
+          "detail_path": "papers/2612-41004v1-efficient-filtering-and-selection-of-text-to-image-diffusion-outputs-wit.md",
+          "paper": {
+            "paper_id": "2612.41004v1",
+            "source": "arXiv",
+            "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees",
+            "abstract": "Text-to-image (T2I) diffusion and flow models spend substantial computation completing generations that may subsequently be rejected based on their quality. Early quality prediction can reduce this waste, but prediction accuracy alone provides no statistical guarantees on the quality of the retained outputs. In this paper, we propose an approach for efficient filtering and seed selection with statistical guarantees. We learn to predict a final-image quality metric from an early estimate of the clean image, using a single predictor per generative model and evaluation metric that can be reused across different tasks and user-specified reliability levels. Specifically, we develop two complementary calibration procedures: (i) a learn-then-test approach for filtering generations across prompts with 'bad-among-kept' rate control, and (ii) a conformal risk control approach for selecting seeds per prompt with guaranteed coverage of a top-scoring seed. We evaluate our approach on four different T2I models and three different quality metrics. For filtering, our approach substantially reduces the time required to obtain a large set of top-quartile images compared to conventional post-generation evaluation. For seed selection, our simple metric-prediction approach outperforms dedicated early-selection methods, while conformal calibration additionally provides statistical guarantees. Our results demonstrate that early quality prediction combined with statistical calibration enables reliable, flexible, and computationally efficient T2I generation.",
+            "authors": [
+              "Yahav Cohen",
+              "Tom Tirer"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI",
+              "cs.LG"
+            ],
+            "published": "2026-12-24 13:54:13+00:00",
+            "updated": "2026-12-24 13:54:13+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41004v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41004v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Image"
+            ],
+            "keyword_score": 8.0,
+            "topic_scores": {
+              "Text-to-Image": 8.0
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "importance_score": 77,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生图 的关键特征。",
+          "direction_fit": "文生图",
+          "detail_path": "papers/2612-40782v1-when-object-replacement-fails-imaging-aware-reference-editing-for-x-ray.md",
+          "paper": {
+            "paper_id": "2612.40782v1",
+            "source": "arXiv",
+            "title": "When Object Replacement Fails: Imaging-Aware Reference Editing for X-ray Security Images",
+            "abstract": "Conventional reference-based image editing treats object insertion primarily as content replacement, an assumption that breaks down in X-ray imaging due to material-dependent superposition. Consequently, inserting a visually plausible object can distort existing background structures and produce implausible overlaps. We address this mismatch by reformulating X-ray security image synthesis as an imaging-aware reference editing problem, which requires determining both where to insert an object and how to preserve its interaction with existing contents. To this end, we propose XrayDoor, a unified framework that combines a Box Location Module (BLM) for context-aware object placement with category-specific geometric priors and a Physics-inspired Adaptive Fusion (PAF) module for attenuation-inspired diffusion guidance. Specifically, PAF leverages pixel-wise relative fusion priorities to adaptively integrate reference appearance and background structures, moving beyond conventional content replacement. We further introduce the X-ray Region-aware Consistency Score (XRCS) to jointly evaluate reference-object consistency and background preservation. Extensive experiments demonstrate that XrayDoor produces more plausible object-background overlaps, achieves stronger region-aware consistency and higher human preference than representative reference-based editors, and improves downstream prohibited-item detection.",
+            "authors": [
+              "Naixin Zhang",
+              "Dongliang Chang",
+              "Yuqi Yang",
+              "Yueying Gao",
+              "Zhanyu Ma"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 11:09:53+00:00",
+            "updated": "2026-12-24 11:09:53+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.40782v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.40782v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Image"
+            ],
+            "keyword_score": 6.0,
+            "topic_scores": {
+              "Text-to-Image": 6.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_name": "Text-to-Video",
+      "topic_name_zh": "文生视频",
+      "summary": "纯文生视频方向更值得持续看长时序一致性、运动建模、可编辑性和训练效率，这类进展在最新会议论文里通常很集中。 本期可以重点留意：Plan Where You Can Predict: Continuous Visual Semantics for Video Generation；VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?。",
+      "trend_signals": [
+        "视频生成研究的核心仍是长时序一致性和运动质量。 本期样本数：3。",
+        "世界模型、压缩表示和效率优化越来越重要。",
+        "顶会论文更适合用来判断真正的技术方向，而不只是看产品效果。"
+      ],
+      "landmark_papers": [
+        {
+          "rank": 1,
+          "importance_score": 98,
+          "selection_reason": "它非常适合用来理解后续绝大多数文生视频方法的共同技术祖先。",
+          "direction_fit": "文生视频",
+          "detail_path": "papers/2204-03458-video-diffusion-models.md",
+          "paper": {
+            "paper_id": "2204.03458",
+            "source": "arXiv",
+            "title": "Video Diffusion Models",
+            "abstract": "这是早期最有代表性的视频扩散模型论文之一，系统展示了扩散方法如何迁移到视频生成。",
+            "authors": [
+              "Jonathan Ho",
+              "Tim Salimans",
+              "Alexey Gritsenko"
+            ],
+            "categories": [],
+            "published": "2022-01-01 00:00:00+00:00",
+            "updated": "2022-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2204.03458",
+            "pdf_url": "https://arxiv.org/pdf/2204.03458",
+            "venue": "",
+            "published_label": "2022",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Video"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Video": 100.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 97,
+          "selection_reason": "如果你要看文生视频真正迈向高质量的一批代表论文，这篇不能缺。",
+          "direction_fit": "文生视频",
+          "detail_path": "papers/2210-02303-imagen-video-high-definition-video-generation-with-diffusion-models.md",
+          "paper": {
+            "paper_id": "2210.02303",
+            "source": "arXiv",
+            "title": "Imagen Video: High Definition Video Generation with Diffusion Models",
+            "abstract": "Imagen Video 展示了级联扩散在高清视频生成上的威力，是高质量视频生成路线的代表作。",
+            "authors": [
+              "Jonathan Ho",
+              "William Chan",
+              "Chitwan Saharia"
+            ],
+            "categories": [],
+            "published": "2022-01-01 00:00:00+00:00",
+            "updated": "2022-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2210.02303",
+            "pdf_url": "https://arxiv.org/pdf/2210.02303",
+            "venue": "",
+            "published_label": "2022",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Video"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Video": 100.0
+            }
+          }
+        }
+      ],
+      "recent_papers": [
+        {
+          "rank": 1,
+          "importance_score": 87,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生视频 的关键特征。",
+          "direction_fit": "文生视频",
+          "detail_path": "papers/2612-41068v1-plan-where-you-can-predict-continuous-visual-semantics-for-video-generat.md",
+          "paper": {
+            "paper_id": "2612.41068v1",
+            "source": "arXiv",
+            "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+            "abstract": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion transformer. This direct interface avoids both quantization error and secondary MLLM re-encoding. Our key observation is that high-dimensional vision features provide strong oracle guidance, yet lose much of that benefit when predicted from text. We therefore learn a compact channel bottleneck to trade minimal oracle fidelity for much stronger predictability. Within this space, teacher forcing trains on reference histories, whereas inference relies on sampled predictions. Perturbing training histories narrows this gap, but fixed reference targets may conflict with valid choices in the altered history. We therefore introduce History-Adaptive Supervision (HAS), which shifts the next-group target by the preceding group's feature residual, preserving the local reference increment. We further introduce Temporal Semantic Alignment (TSA) to couple sampling noise across groups and inject temporal positions into cross-attention, and post-train the predictor with rewards on synthesized videos. With a 5B synthesizer, Prax reaches 82.83 Semantic Score and 27.93 Overall Consistency on VBench. It also extends naturally to instruction-guided video editing, achieving 3.26 on OpenVE-Bench and remaining competitive with several larger unified models.",
+            "authors": [
+              "Ye Tian",
+              "Chao Tang",
+              "Qingyu Shi",
+              "Wanggui He",
+              "Mushui Liu",
+              "Aixi Zhang",
+              "Jason Li",
+              "Hao Jiang",
+              "Yunhai Tong"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 14:43:31+00:00",
+            "updated": "2026-12-24 14:43:31+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41068v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41068v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Video"
+            ],
+            "keyword_score": 11.0,
+            "topic_scores": {
+              "Text-to-Video": 11.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 85,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生视频 的关键特征。",
+          "direction_fit": "文生视频",
+          "detail_path": "papers/2612-41416v1-videogear-do-video-generation-and-editing-models-obey-the-algebra-of-the.md",
+          "paper": {
+            "paper_id": "2612.41416v1",
+            "source": "arXiv",
+            "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+            "abstract": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six task families, from text-to-video generation to temporal action editing. Its 1,080 human-curated items fill every task-law cell equally, and 360 pair two calls that differ only in operation order. A two-stage judge answers neutral per-video questions, and code applies the law; we validate it on controls with known verdicts and against blinded human ratings, where it outperforms a direct-question baseline (Cohen's $κ=0.65$ vs. 0.29). Across 10 open models and 27 model-task pairs, no model follows these instructions reliably: human raters pass 10.8% of a weighted sample, and no law beyond Identity exceeds 6.4%. Visual quality is high (0.713) while operation accuracy is low (0.252), and about 94% of rated two-step paths fail first at the start or first step, before the law is tested. Editors often show the target state from the first frame without making the change. By the judge, the closed Gemini Omni 1.2 Flash does better but still fails most items, passing 44% of a 72-item subset (95% CI: 33-56%). Code and data are released at https://gaash-lab.github.io/VideoGEAR",
+            "authors": [
+              "Tafheem Ul Islam Malik",
+              "Iram Naseer",
+              "Tajamul Ashraf",
+              "Janibul Bashir"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 18:50:09+00:00",
+            "updated": "2026-12-24 18:50:09+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41416v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41416v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Video",
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 16.0,
+            "topic_scores": {
+              "Text-to-Video": 10.0,
+              "Text-to-Video + Agentic AI": 16.0
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "importance_score": 83,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生视频 的关键特征。",
+          "direction_fit": "文生视频",
+          "detail_path": "papers/2612-41293v1-worldgpt-geometry-grounded-video-synthesis-with-revisit-consistency-and.md",
+          "paper": {
+            "paper_id": "2612.41293v1",
+            "source": "arXiv",
+            "title": "WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity",
+            "abstract": "Executable 3D worlds provide a controllable interface for video synthesis, with scene programs specifying geometry, motion, and camera trajectories. Translating these specifications into realistic videos requires preserving fine input structures and maintaining previously generated appearance across scene revisits. We present WorldGPT, a geometry-grounded video synthesis framework, together with a dataset suite for learning and evaluating both capabilities. The suite contains over 24K examples spanning text preservation, hand preservation, and appearance consistency. It combines rendered scenes with real hand videos, providing paired guidance and target videos, region annotations, aligned text-editing pairs, and paired trajectories through static and dynamic worlds. WorldGPT strengthens text and hand preservation through region-aware flow-matching supervision, emphasizing small but structurally important regions. For revisit consistency, geometry-addressed appearance memory uses known geometry and persistent surface correspondences to align historical appearance with target views. Validity filtering ensures reliable appearance reuse, without requiring geometry re-estimation from generated images. WorldGPT also supports local text and object editing through scene controls and appearance memory. Compared with the original Wan control model, WorldGPT improves hand keypoint PCK and text exact-match accuracy by 21.27 and 10.35 percentage points, respectively, and reduces cross-segment RGB mean absolute error by 64.9\\% on static scenes and 62.0\\% on dynamic scenes.",
+            "authors": [
+              "Man Jiang",
+              "Zhenshan Tan",
+              "Jialin Guan",
+              "Deyi Ji",
+              "Qi Zhu",
+              "Tianrun Chen",
+              "Lanyun Zhu",
+              "Xingyu Zhu",
+              "Xianyi Chen",
+              "Qi Cui",
+              "Cheng Chen",
+              "Yi Tan",
+              "Yanbin Hao"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 17:28:07+00:00",
+            "updated": "2026-12-24 17:28:07+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41293v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41293v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Video",
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 16.0,
+            "topic_scores": {
+              "Text-to-Video": 9.0,
+              "Text-to-Video + Agentic AI": 16.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_name": "Text-to-Image + Agentic AI",
+      "topic_name_zh": "文生图 + Agentic AI",
+      "summary": "这个方向更值得关注的是：大模型如何成为图像生成与编辑工具链的编排层，让生成流程可拆解、可修正、可多步执行。 本期可以重点留意：CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows。",
+      "trend_signals": [
+        "图像生成逐步成为可被 Agent 拆解和调度的工作流。 本期样本数：1。",
+        "编辑、重绘、局部控制等能力会比单纯画质更重要。",
+        "多模型协作会比单模型单次输出更值得关注。"
+      ],
+      "landmark_papers": [
+        {
+          "rank": 1,
+          "importance_score": 98,
+          "selection_reason": "这是图像生成 Agent 化的代表作之一，适合用来理解多工具视觉工作流如何被大模型调度。",
+          "direction_fit": "文生图 + Agentic AI",
+          "detail_path": "papers/2303-04671-visual-chatgpt-talking-drawing-and-editing-with-visual-foundation-models.md",
+          "paper": {
+            "paper_id": "2303.04671",
+            "source": "arXiv",
+            "title": "Visual ChatGPT: Talking, Drawing and Editing with Visual Foundation Models",
+            "abstract": "这篇工作把 ChatGPT 作为调度层，串联图像生成、编辑、理解等视觉基础模型，代表了“用 Agent 编排视觉生成工具链”的早期范式。",
+            "authors": [
+              "Chenfei Wu",
+              "Shengming Yin",
+              "Weixiang Sun"
+            ],
+            "categories": [],
+            "published": "2023-01-01 00:00:00+00:00",
+            "updated": "2023-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2303.04671",
+            "pdf_url": "https://arxiv.org/pdf/2303.04671",
+            "venue": "",
+            "published_label": "2023",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Image + Agentic AI"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Image + Agentic AI": 100.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 97,
+          "selection_reason": "它是理解“视觉生成或视觉专家能力如何被 Agent 框架统一调度”的关键参考。",
+          "direction_fit": "文生图 + Agentic AI",
+          "detail_path": "papers/2303-11381-mm-react-prompting-chatgpt-for-multimodal-reasoning-and-action.md",
+          "paper": {
+            "paper_id": "2303.11381",
+            "source": "arXiv",
+            "title": "MM-REACT: Prompting ChatGPT for Multimodal Reasoning and Action",
+            "abstract": "这篇论文强调让大模型通过外部视觉专家工具处理图像与视频任务，展示了多模态推理与行动的编排方式。",
+            "authors": [
+              "Shizhe Diao",
+              "Tianyao Wei",
+              "Ziwei Wang"
+            ],
+            "categories": [],
+            "published": "2023-01-01 00:00:00+00:00",
+            "updated": "2023-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2303.11381",
+            "pdf_url": "https://arxiv.org/pdf/2303.11381",
+            "venue": "",
+            "published_label": "2023",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Image + Agentic AI"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Image + Agentic AI": 100.0
+            }
+          }
+        }
+      ],
+      "recent_papers": [
+        {
+          "rank": 1,
+          "importance_score": 90,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生图 + Agentic AI 的关键特征。",
+          "direction_fit": "文生图 + Agentic AI",
+          "detail_path": "papers/2612-41332v1-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professio.md",
+          "paper": {
+            "paper_id": "2612.41332v1",
+            "source": "arXiv",
+            "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+            "abstract": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assignment pairs a detailed engineering brief with heterogeneous materials, such as drawings, specifications, and existing native CAD projects, requiring agents to coordinate interdependent operations in native CAD environments to deliver a coherent design. To evaluate these open-ended deliverables, we combine programmatic checks of explicit constraints with independent agent inspection, scoring functional correctness, engineering quality, and visual quality separately. Experiments across twelve frontier (M)LLMs show that even the strongest agent reaches only 71.93 out of 100, and most score below 50. While current models can often construct plausible basic geometry, they struggle to maintain coherence across long-horizon workflows and satisfy professional assembly and manufacturing requirements.",
+            "authors": [
+              "Yuchi Wang",
+              "Xinyu Fang",
+              "Rongyao Fang",
+              "Tiancheng Gu",
+              "Weihao Yu",
+              "Xilin Wei",
+              "Yizhou Wang",
+              "Dayiheng Liu",
+              "Hongsheng Li",
+              "Shuai Bai"
+            ],
+            "categories": [
+              "cs.CL",
+              "cs.AI",
+              "cs.CV"
+            ],
+            "published": "2026-12-24 17:55:10+00:00",
+            "updated": "2026-12-24 17:55:10+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41332v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41332v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Agentic AI",
+              "Text-to-Image + Agentic AI"
+            ],
+            "keyword_score": 18.0,
+            "topic_scores": {
+              "Agentic AI": 5.0,
+              "Text-to-Image + Agentic AI": 18.0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "topic_name": "Text-to-Video + Agentic AI",
+      "topic_name_zh": "文生视频 + Agentic AI",
+      "summary": "这个方向正在从单纯的视频生成走向可交互环境、世界模型和长时序控制，为 Agent 提供训练与模拟空间。 本期可以重点留意：Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections；World2Code: Rethinking the Role of Video Diffusion in Code World Models。",
+      "trend_signals": [
+        "视频生成开始和世界模型、模拟环境概念靠近。 本期样本数：3。",
+        "长时序一致性和动作反馈是关键难点。",
+        "这一方向更适合关注“环境可用性”而不是单段视频好不好看。"
+      ],
+      "landmark_papers": [
+        {
+          "rank": 1,
+          "importance_score": 98,
+          "selection_reason": "虽然它不是今天意义上的文生视频系统，但它是视频世界模型与 Agent 结合最重要的源头之一。",
+          "direction_fit": "文生视频 + Agentic AI",
+          "detail_path": "papers/1803-10122-world-models.md",
+          "paper": {
+            "paper_id": "1803.10122",
+            "source": "arXiv",
+            "title": "World Models",
+            "abstract": "这篇经典工作提出用生成式环境模型压缩视觉世界并支持控制决策，为后续“生成环境服务 Agent”路线奠定了思想基础。",
+            "authors": [
+              "David Ha",
+              "Jürgen Schmidhuber"
+            ],
+            "categories": [],
+            "published": "2018-01-01 00:00:00+00:00",
+            "updated": "2018-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/1803.10122",
+            "pdf_url": "https://arxiv.org/pdf/1803.10122",
+            "venue": "",
+            "published_label": "2018",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Video + Agentic AI": 100.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 97,
+          "selection_reason": "如果你关心视频生成如何进一步成为 Agent 的训练场和模拟器，这篇很值得长期追踪。",
+          "direction_fit": "文生视频 + Agentic AI",
+          "detail_path": "papers/2402-15391-genie-generative-interactive-environments.md",
+          "paper": {
+            "paper_id": "2402.15391",
+            "source": "arXiv",
+            "title": "Genie: Generative Interactive Environments",
+            "abstract": "这篇工作从视频数据中学习可交互生成环境，让模型不仅生成视觉内容，还能支持动作驱动的环境反馈，是视频世界模型和 Agent 交叉方向的重要信号。",
+            "authors": [
+              "Google DeepMind"
+            ],
+            "categories": [],
+            "published": "2024-01-01 00:00:00+00:00",
+            "updated": "2024-01-01 00:00:00+00:00",
+            "abs_url": "https://arxiv.org/abs/2402.15391",
+            "pdf_url": "https://arxiv.org/pdf/2402.15391",
+            "venue": "",
+            "published_label": "2024",
+            "collection_kind": "landmark",
+            "matched_topics": [
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 100.0,
+            "topic_scores": {
+              "Text-to-Video + Agentic AI": 100.0
+            }
+          }
+        }
+      ],
+      "recent_papers": [
+        {
+          "rank": 1,
+          "importance_score": 90,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生视频 + Agentic AI 的关键特征。",
+          "direction_fit": "文生视频 + Agentic AI",
+          "detail_path": "papers/2612-41273v1-self-evolving-agentic-verification-of-driving-vlas-via-action-level-prio.md",
+          "paper": {
+            "paper_id": "2612.41273v1",
+            "source": "arXiv",
+            "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+            "abstract": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+            "authors": [
+              "Jiho Choi",
+              "Vijay Kumar BG",
+              "Sparsh Garg",
+              "Hyunjung Shim",
+              "Manmohan Chandraker",
+              "Abhishek Aich"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "published": "2026-12-24 17:11:27+00:00",
+            "updated": "2026-12-24 17:11:27+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41273v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41273v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Agentic AI",
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 28.0,
+            "topic_scores": {
+              "Agentic AI": 8.0,
+              "Text-to-Video + Agentic AI": 28.0
+            }
+          }
+        },
+        {
+          "rank": 2,
+          "importance_score": 90,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生视频 + Agentic AI 的关键特征。",
+          "direction_fit": "文生视频 + Agentic AI",
+          "detail_path": "papers/2612-41084v1-world2code-rethinking-the-role-of-video-diffusion-in-code-world-models.md",
+          "paper": {
+            "paper_id": "2612.41084v1",
+            "source": "arXiv",
+            "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+            "abstract": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. Starting from a real-world, coarse-conditioned, or freely generated video, World2Code recovers an executable world with editable physical properties, interaction rules, and autonomous agent policies through geometric reconstruction, semantic reasoning, and physics-based verification. During world evolution, we introduce coarse-grained event proxies that allow video models to synthesize complex motions, interactions, and secondary effects without explicitly modeling every detail. Inspired by recursive self-improvement (RSI), we establish a feedback loop between video generation and inverse world modeling, progressively converting generated content into explicitly controllable world states. Qualitative results across diverse scenes demonstrate that World2Code transforms monocular videos into interactive 3D worlds supporting free exploration, causal interventions, and rich dynamic generation.",
+            "authors": [
+              "Xuechen Wang",
+              "Yangguang Zhang",
+              "Yanming Yang",
+              "Bingshan Hu",
+              "Wenguan Wang",
+              "Weiwei Xu",
+              "Chi Zhang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "published": "2026-12-24 14:54:24+00:00",
+            "updated": "2026-12-24 14:54:24+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41084v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41084v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Agentic AI",
+              "Text-to-Video",
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 27.0,
+            "topic_scores": {
+              "Agentic AI": 5.0,
+              "Text-to-Video": 9.0,
+              "Text-to-Video + Agentic AI": 27.0
+            }
+          }
+        },
+        {
+          "rank": 3,
+          "importance_score": 90,
+          "selection_reason": "这是这个方向近期更值得跟踪的新工作之一，它同时命中了 文生视频 + Agentic AI 的关键特征。",
+          "direction_fit": "文生视频 + Agentic AI",
+          "detail_path": "papers/2612-41074v1-foreguard-task-grounded-predictive-multimodal-safety-for-embodied-agents.md",
+          "paper": {
+            "paper_id": "2612.41074v1",
+            "source": "arXiv",
+            "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+            "abstract": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks.",
+            "authors": [
+              "Bohao Liao",
+              "Boyu Deng",
+              "Qipeng Song",
+              "Jin Cao",
+              "Jieling Wang",
+              "Jingchao Wang"
+            ],
+            "categories": [
+              "cs.LG"
+            ],
+            "published": "2026-12-24 14:47:46+00:00",
+            "updated": "2026-12-24 14:47:46+00:00",
+            "abs_url": "http://arxiv.org/abs/2612.41074v1",
+            "pdf_url": "https://arxiv.org/pdf/2612.41074v1",
+            "venue": "",
+            "published_label": "",
+            "collection_kind": "recent",
+            "matched_topics": [
+              "Text-to-Video + Agentic AI"
+            ],
+            "keyword_score": 26.0,
+            "topic_scores": {
+              "Text-to-Video + Agentic AI": 26.0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "paper_details": {
+    "2210.03629": "papers/2210-03629-react-synergizing-reasoning-and-acting-in-language-models.md",
+    "2302.04761": "papers/2302-04761-toolformer-language-models-can-teach-themselves-to-use-tools.md",
+    "2612.41316v1": "papers/2612-41316v1-scalable-deterministic-and-agentic-investigation-of-faers-pharmacovigila.md",
+    "2612.41040v1": "papers/2612-41040v1-manicraft-agentic-manipulation-of-articulated-objects.md",
+    "2612.41017v1": "papers/2612-41017v1-gcl-mad-graph-guided-conflict-localization-for-llm-multi-agent-debate.md",
+    "2112.10752": "papers/2112-10752-high-resolution-image-synthesis-with-latent-diffusion-models.md",
+    "2302.05543": "papers/2302-05543-adding-conditional-control-to-text-to-image-diffusion-models.md",
+    "2612.40975v1": "papers/2612-40975v1-draft-detail-representations-as-flow-generated-continuous-text-latents-f.md",
+    "2612.41004v1": "papers/2612-41004v1-efficient-filtering-and-selection-of-text-to-image-diffusion-outputs-wit.md",
+    "2612.40782v1": "papers/2612-40782v1-when-object-replacement-fails-imaging-aware-reference-editing-for-x-ray.md",
+    "2204.03458": "papers/2204-03458-video-diffusion-models.md",
+    "2210.02303": "papers/2210-02303-imagen-video-high-definition-video-generation-with-diffusion-models.md",
+    "2612.41068v1": "papers/2612-41068v1-plan-where-you-can-predict-continuous-visual-semantics-for-video-generat.md",
+    "2612.41416v1": "papers/2612-41416v1-videogear-do-video-generation-and-editing-models-obey-the-algebra-of-the.md",
+    "2612.41293v1": "papers/2612-41293v1-worldgpt-geometry-grounded-video-synthesis-with-revisit-consistency-and.md",
+    "2303.04671": "papers/2303-04671-visual-chatgpt-talking-drawing-and-editing-with-visual-foundation-models.md",
+    "2303.11381": "papers/2303-11381-mm-react-prompting-chatgpt-for-multimodal-reasoning-and-action.md",
+    "2612.41332v1": "papers/2612-41332v1-cadflow-evaluating-multimodal-agents-on-productivity-tasks-via-professio.md",
+    "1803.10122": "papers/1803-10122-world-models.md",
+    "2402.15391": "papers/2402-15391-genie-generative-interactive-environments.md",
+    "2612.41273v1": "papers/2612-41273v1-self-evolving-agentic-verification-of-driving-vlas-via-action-level-prio.md",
+    "2612.41084v1": "papers/2612-41084v1-world2code-rethinking-the-role-of-video-diffusion-in-code-world-models.md",
+    "2612.41074v1": "papers/2612-41074v1-foreguard-task-grounded-predictive-multimodal-safety-for-embodied-agents.md"
+  }
+}
